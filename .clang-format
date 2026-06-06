@@ -1,0 +1,277 @@
+---
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+AccessModifierOffset: -1
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+AlignOperands: true
+AlignTrailingComments: true
+AllowAllParametersOfDeclarationOnNextLine: true
+AllowShortBlocksOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: true
+AllowShortLoopsOnASingleLine: true
+AlwaysAfterBreak: true
+AlwaysBeforeBreak: false
+AlwaysRetainBlockParameters: false
+AlwaysRetainFirstParameterBlock: true
+AlwaysSplitAfterReturnType: None
+AlwaysSplitBeforeParameterBlocks: false
+AttributeMacros: []
+BreakBeforeBinaryOperators: None
+BreakBeforeBraces: Attach
+BreakBeforeInheritanceComma: false
+BreakBeforeTernaryOperators: true
+BreakConstructorInitializers: BeforeColon
+BreakInheritanceList: BeforeColon
+BreakStringLiterals: true
+ConstructorInitializerIndentWidth: 4
+ContinuationIndentWidth: 4
+Cpp11BracedListStyle: true
+DerivePointerAlignment: false
+PointerAlignment: Left
+ReflowComments: true
+SortIncludes: true
+SortUsingDeclarations: true
+SpaceAfterCStyleCast: false
+SpaceAfterTemplateKeyword: true
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeParens: ControlStatements
+SpaceInEmptyParentheses: false
+SpaceBeforeComments: true
+SpaceBetweenEmptyLambdaBrackets: false
+SpaceBetweenEmptyTemplateBrackets: false
+Standard: Auto
+Language: Cpp
+# Include categories
+IncludeCategories:
+  - Regex: '^<.*\.h>'
+    Priority: 2
+  - Regex: '^<.*'
+    Priority: 1
+  - Regex: '.*'
+    Priority: 0
+# Macro definitions
+MacroBlockBegin: ''
+MacroBlockEnd: ''
+NamespaceIndentation: None
+ObjCBlockIndentWidth: 2
+ObjCSpaceAfterProperty: false
+ObjCSpaceBeforeBlock: true
+PenaltyBreakAssignment: 2
+PenaltyBreakBeforeFirstCallParameter: 19
+PenaltyBreakComment: 300
+PenaltyBreakFirstLessLess: 120
+PenaltyBreakString: 1000
+PenaltyBreakTemplateDeclaration: 10
+PenaltyExcessCharacter: 1000000
+PenaltyReturnTypeOnItsOwnLine: 200
+ReorderLocalVariables: true
+ReorderPrivateFields: true
+SortIncludes: true
+SortUsingDeclarations: true
+# Empty line before access modifiers
+EmptyLineBeforeAccessModifier: No
+# Empty line after access modifiers
+EmptyLineAfterAccessModifier: No
+# Empty line before class
+EmptyLineBeforeClass: No
+# Empty line after class
+EmptyLineAfterClass: No
+# Empty line before member functions
+EmptyLineBeforeMemberFunction: No
+# Empty line after member functions
+EmptyLineAfterMemberFunction: No
+# Empty line before member variables
+EmptyLineBeforeMemberVariable: No
+# Empty line after member variables
+EmptyLineAfterMemberVariable: No
+# Empty line before protected
+EmptyLineBeforeProtected: No
+# Empty line after protected
+EmptyLineAfterProtected: No
+# Empty line before private
+EmptyLineBeforePrivate: No
+# Empty line after private
+EmptyLineAfterPrivate: No
+# Empty line before public
+EmptyLineBeforePublic: No
+# Empty line after public
+EmptyLineAfterPublic: No
+# Empty line before namespace
+EmptyLineBeforeNamespace: No
+# Empty line after namespace
+EmptyLineAfterNamespace: No
+# Empty line before using
+EmptyLineBeforeUsing: No
+# Empty line after using
+EmptyLineAfterUsing: No
+# Empty line before include
+EmptyLineBeforeInclude: No
+# Empty line after include
+EmptyLineAfterInclude: No
+# Empty line before macro
+EmptyLineBeforeMacro: No
+# Empty line after macro
+EmptyLineAfterMacro: No
+# Empty line before comment
+EmptyLineBeforeComment: No
+# Empty line after comment
+EmptyLineAfterComment: No
+# Empty line before declaration
+EmptyLineBeforeDeclaration: No
+# Empty line after declaration
+EmptyLineAfterDeclaration: No
+# Empty line before statement
+EmptyLineBeforeStatement: No
+# Empty line after statement
+EmptyLineAfterStatement: No
+# Empty line before expression
+EmptyLineBeforeExpression: No
+# Empty line after expression
+EmptyLineAfterExpression: No
+# Empty line before block
+EmptyLineBeforeBlock: No
+# Empty line after block
+EmptyLineAfterBlock: No
+# Empty line before return
+EmptyLineBeforeReturn: No
+# Empty line after return
+EmptyLineAfterReturn: No
+# Empty line before throw
+EmptyLineBeforeThrow: No
+# Empty line after throw
+EmptyLineAfterThrow: No
+# Empty line before break
+EmptyLineBeforeBreak: No
+# Empty line after break
+EmptyLineAfterBreak: No
+# Empty line before continue
+EmptyLineBeforeContinue: No
+# Empty line after continue
+EmptyLineAfterContinue: No
+# Empty line before goto
+EmptyLineBeforeGoto: No
+# Empty line after goto
+EmptyLineAfterGoto: No
+# Empty line before label
+EmptyLineBeforeLabel: No
+# Empty line after label
+EmptyLineAfterLabel: No
+# Empty line before case
+EmptyLineBeforeCase: No
+# Empty line after case
+EmptyLineAfterCase: No
+# Empty line before default
+EmptyLineBeforeDefault: No
+# Empty line after default
+EmptyLineAfterDefault: No
+# Empty line before switch
+EmptyLineBeforeSwitch: No
+# Empty line after switch
+EmptyLineAfterSwitch: No
+# Empty line before if
+EmptyLineBeforeIf: No
+# Empty line after if
+EmptyLineAfterIf: No
+# Empty line before else
+EmptyLineBeforeElse: No
+# Empty line after else
+EmptyLineAfterElse: No
+# Empty line before for
+EmptyLineBeforeFor: No
+# Empty line after for
+EmptyLineAfterFor: No
+# Empty line before while
+EmptyLineBeforeWhile: No
+# Empty line after while
+EmptyLineAfterWhile: No
+# Empty line before do
+EmptyLineBeforeDo: No
+# Empty line after do
+EmptyLineAfterDo: No
+# Empty line before switch
+EmptyLineBeforeSwitch: No
+# Empty line after switch
+EmptyLineAfterSwitch: No
+# Empty line before try
+EmptyLineBeforeTry: No
+# Empty line after try
+EmptyLineAfterTry: No
+# Empty line before catch
+EmptyLineBeforeCatch: No
+# Empty line after catch
+EmptyLineAfterCatch: No
+# Empty line before finally
+EmptyLineBeforeFinally: No
+# Empty line after finally
+EmptyLineAfterFinally: No
+# Empty line before try
+EmptyLineBeforeTry: No
+# Empty line after try
+EmptyLineAfterTry: No
+# Empty line before catch
+EmptyLineBeforeCatch: No
+# Empty line after catch
+EmptyLineAfterCatch: No
+# Empty line before finally
+EmptyLineBeforeFinally: No
+# Empty line after finally
+EmptyLineAfterFinally: No
+# Empty line before destructor
+EmptyLineBeforeDestructor: No
+# Empty line after destructor
+EmptyLineAfterDestructor: No
+# Empty line before constructor
+EmptyLineBeforeConstructor: No
+# Empty line after constructor
+EmptyLineAfterConstructor: No
+# Empty line before operator
+EmptyLineBeforeOperator: No
+# Empty line after operator
+EmptyLineAfterOperator: No
+# Empty line before function
+EmptyLineBeforeFunction: No
+# Empty line after function
+EmptyLineAfterFunction: No
+# Empty line before class
+EmptyLineBeforeClass: No
+# Empty line after class
+EmptyLineAfterClass: No
+# Empty line before struct
+EmptyLineBeforeStruct: No
+# Empty line after struct
+EmptyLineAfterStruct: No
+# Empty line before union
+EmptyLineBeforeUnion: No
+# Empty line after union
+EmptyLineAfterUnion: No
+# Empty line before enum
+EmptyLineBeforeEnum: No
+# Empty line after enum
+EmptyLineAfterEnum: No
+# Empty line before typedef
+EmptyLineBeforeTypedef: No
+# Empty line after typedef
+EmptyLineAfterTypedef: No
+# Empty line before using
+EmptyLineBeforeUsing: No
+# Empty line after using
+EmptyLineAfterUsing: No
+# Empty line before namespace
+EmptyLineBeforeNamespace: No
+# Empty line after namespace
+EmptyLineAfterNamespace: No
+# Empty line before template
+EmptyLineBeforeTemplate: No
+# Empty line after template
+EmptyLineAfterTemplate: No
+# Empty line before macro
+EmptyLineBeforeMacro: No
+# Empty line after macro
+EmptyLineAfterMacro: No

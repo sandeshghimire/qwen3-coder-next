@@ -1,0 +1,118 @@
+syntax = "proto3";
+
+package kvstore;
+
+// ============================================================================
+// Message Definitions
+// ============================================================================
+
+// Request message for Get operation
+message GetRequest {
+    string key = 1;
+}
+
+// Response message for Get operation
+message GetResponse {
+    string value = 1;
+    bool found = 2;
+}
+
+// Request message for Set operation
+message SetRequest {
+    string key = 1;
+    string value = 2;
+}
+
+// Response message for Set operation
+message SetResponse {
+    bool success = 1;
+}
+
+// Request message for Delete operation
+message DeleteRequest {
+    string key = 1;
+}
+
+// Response message for Delete operation
+message DeleteResponse {
+    bool success = 1;
+}
+
+// Request message for Publish operation
+message PublishRequest {
+    string topic = 1;
+    string message = 2;
+}
+
+// Response message for Publish operation
+message PublishResponse {
+    bool success = 1;
+    int32 subscribers_notified = 2;
+}
+
+// Request message for Subscribe operation (server streaming)
+message SubscribeRequest {
+    string topic = 1;
+}
+
+// Message published to subscribers
+message SubscriptionUpdate {
+    string topic = 1;
+    string message = 2;
+    int64 timestamp = 3;
+}
+
+// Request message for BulkSet operation (client streaming)
+message BulkSetRequest {
+    string key = 1;
+    string value = 2;
+}
+
+// Response message for BulkSet operation
+message BulkSetResponse {
+    int32 total_keys = 1;
+    int32 successful_sets = 2;
+    int32 failed_sets = 3;
+}
+
+// Request message for Session operation (bidirectional streaming)
+message SessionRequest {
+    oneof command {
+        string subscribe_topic = 1;
+        string unsubscribe_topic = 2;
+        string set_key = 3;
+        string get_key = 4;
+    }
+}
+
+// Response message for Session operation
+message SessionResponse {
+    oneof response {
+        SubscriptionUpdate update = 1;
+        GetResponse get_response = 2;
+        SetResponse set_response = 3;
+        string error = 4;
+    }
+}
+
+// ============================================================================
+// Service Definitions
+// ============================================================================
+
+// Key-Value Store Service with all gRPC communication patterns
+service KVStore {
+    // Unary: Single request, single response
+    rpc Get(GetRequest) returns (GetResponse);
+    
+    // Server Streaming: Single request, stream of responses
+    rpc Subscribe(SubscribeRequest) returns (stream SubscriptionUpdate);
+    
+    // Client Streaming: Stream of requests, single response
+    rpc BulkSet(stream BulkSetRequest) returns (BulkSetResponse);
+    
+    // Bidirectional Streaming: Stream of requests, stream of responses
+    rpc Session(stream SessionRequest) returns (stream SessionResponse);
+    
+    // Publish message to a topic (unary, for pub/sub)
+    rpc Publish(PublishRequest) returns (PublishResponse);
+}
